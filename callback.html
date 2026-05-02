@@ -9,10 +9,12 @@
   <code id="code">No code parameter found.</code>
 </div>
 <script>
-const params = new URLSearchParams(window.location.search);
-const code = params.get('code');
-const error = params.get('error');
-document.getElementById('code').textContent = code || (error ? 'Error: ' + error : 'No code parameter found.');
+const searchParams = new URLSearchParams(window.location.search);
+const hashParams = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+const code = searchParams.get('code');
+const accessToken = hashParams.get('access_token');
+const error = searchParams.get('error') || hashParams.get('error');
+document.getElementById('code').textContent = code || accessToken || (error ? 'Error: ' + error : 'No code or access_token parameter found.');
 </script>
 <p><a href="./index.html">Back home</a></p>
 </body></html>
