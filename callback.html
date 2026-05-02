@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Authorization Callback | Arya Health Data Connector</title><style>body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:760px;margin:48px auto;padding:0 22px;line-height:1.65}code{background:#f1f3f5;padding:2px 6px;border-radius:6px;word-break:break-all}.box{border:1px solid #ddd;border-radius:14px;padding:18px;background:#fafafa}</style></head><body>
+<h1>Authorization Callback</h1>
+<p>This page receives OAuth redirect parameters for Arya Health Data Connector.</p>
+<div class="box">
+  <p><strong>Status:</strong> Redirect received.</p>
+  <p>If a code is present below, copy it and provide it to the local ingestion setup script.</p>
+  <p>Authorization code:</p>
+  <code id="code">No code parameter found.</code>
+</div>
+<script>
+const params = new URLSearchParams(window.location.search);
+const code = params.get('code');
+const error = params.get('error');
+document.getElementById('code').textContent = code || (error ? 'Error: ' + error : 'No code parameter found.');
+</script>
+<p><a href="./index.html">Back home</a></p>
+</body></html>

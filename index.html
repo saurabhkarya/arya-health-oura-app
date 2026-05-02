@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arya Health Data Connector</title>
+  <meta name="description" content="Private personal health data connector used by Saurabh Arya to import Oura data into his local health analytics database." />
+  <style>
+    :root { color-scheme: light dark; --bg:#0b1020; --card:#111936; --text:#f7f8fb; --muted:#b9c0d4; --accent:#85e0c3; }
+    body { margin:0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: radial-gradient(circle at top, #17244c, var(--bg)); color:var(--text); line-height:1.6; }
+    main { max-width:880px; margin:0 auto; padding:64px 22px; }
+    .card { background:rgba(17,25,54,.84); border:1px solid rgba(255,255,255,.10); border-radius:24px; padding:34px; box-shadow:0 20px 60px rgba(0,0,0,.28); }
+    h1 { font-size: clamp(2.2rem, 6vw, 4.4rem); line-height:1; margin:0 0 18px; letter-spacing:-.05em; }
+    h2 { margin-top:36px; }
+    p, li { color:var(--muted); font-size:1.05rem; }
+    a { color:var(--accent); }
+    .pill { display:inline-block; color:#06251d; background:var(--accent); padding:6px 12px; border-radius:999px; font-weight:700; font-size:.85rem; margin-bottom:22px; }
+    .links { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .links a { border:1px solid rgba(133,224,195,.45); border-radius:12px; padding:10px 14px; text-decoration:none; }
+    code { background:rgba(255,255,255,.09); padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <span class="pill">Private personal analytics connector</span>
+    <h1>Arya Health Data Connector</h1>
+    <p>
+      Arya Health Data Connector is a private, non-commercial application used by Saurabh Arya to connect his Oura account to his own local health and fitness database.
+    </p>
+    <p>
+      The application helps retrieve personal Oura health metrics such as sleep, readiness, activity, heart rate, and recovery data for personal tracking and analysis only.
+    </p>
+    <h2>What this app does</h2>
+    <ul>
+      <li>Connects to Oura using OAuth or a personal access token.</li>
+      <li>Stores retrieved data in Saurabh Arya's private local database.</li>
+      <li>Does not sell, share, or expose data to third parties.</li>
+      <li>Is not a public product, medical device, or clinical service.</li>
+    </ul>
+    <h2>OAuth Redirect</h2>
+    <p>
+      OAuth redirect handling is available at <code>/callback</code>. This page exists so Oura can redirect authorization results back to the app during setup.
+    </p>
+    <div class="links">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+      <a href="./callback.html">Redirect URI / Callback</a>
+    </div>
+  </section>
+</main>
+</body>
+</html>
